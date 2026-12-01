@@ -25,7 +25,7 @@ Since this company is in the start-up phase, I had many responsibilites and I di
 - Managing mechanical assemblies and adapting designs to various manufacturing methods.  
 - Coordinating with and negotiating subcontractors from different parts of the world.  
 - Overseeing and managing component orders and supplier sourcing.  
-- Supervising and mentoring student interns during project development.  
+- Supervising and mentoring student interns during project development..
 
 ## The most fun skill that I learned was operating different CNC machines. For that I used Inventor HSM. 
 
