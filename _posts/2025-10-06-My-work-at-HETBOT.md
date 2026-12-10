@@ -1,5 +1,5 @@
 ---
-title: One year at HETBOT
+title: My work at HETBOT
 author: Brunon
 date: 2025-10-06 9:00:00 +0100
 categories: [Work experience]
