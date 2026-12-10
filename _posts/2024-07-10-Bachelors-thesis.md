@@ -8,6 +8,9 @@ pin: true
 math: true
 mermaid: true
 render_with_liquid: false
+image:
+  path: /assets/2024-07-10-Bachelors-thesis/maxon-logo.png
+  alt: maxon group
 #comment
 
 ---
